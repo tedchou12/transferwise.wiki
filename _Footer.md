@@ -3,7 +3,6 @@
 
 You can always help by contributing to the project directly with PR. Make sure that you don't upload your account credentials accidentally.
 
-https://github.com/tedchou12/webull/wiki/For-Developers-Contributors
 
 or if you like the project and would like me to devote my time to it, you can support me here directly:
 
